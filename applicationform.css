@@ -1,0 +1,50 @@
+body{
+
+    background-color: lightyellow;
+    font-family: Arial;
+    margin-left:40px;
+
+}
+
+h1{
+
+    color: darkblue;
+
+}
+
+label{
+
+    font-weight:bold;
+
+}
+
+
+input{
+
+    width:250px;
+    padding:8px;
+
+}
+
+select{
+
+    width:270px;
+    padding:8px;
+
+}
+
+textarea{
+
+    width:270px;
+
+}
+
+input[type="submit"]{
+
+    background-color:green;
+    color:white;
+    border:none;
+    width:120px;
+    padding:10px;
+
+}
